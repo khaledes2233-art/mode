@@ -18,3 +18,22 @@ button{
     justify-content: space-evenly;
     width: 25%;
 }
+
+.black{
+    background-color: black;
+    color: white;
+}
+.light{
+    background-color: white;
+    color: black;
+}
+.blue{
+    background-color: blue;
+    color: white;
+}
+body.black button{
+    background-color: gray;
+}
+body.blue button{
+    background-color: lightblue;
+}
